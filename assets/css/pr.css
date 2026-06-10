@@ -1,0 +1,18 @@
+/* Esto hace que la tarjeta se meta dentro de la imagen */
+.card-objetivo {
+    margin-left: -80px; /* Jala la tarjeta a la izquierda */
+    z-index: 5;         /* La pone por encima de la imagen */
+    border-radius: 15px;
+    background-color: white;
+}
+
+/* IMPORTANTE: En celulares no debe haber margen negativo */
+@media (max-width: 991px) {
+    .card-objetivo {
+        margin-left: 0;
+        margin-top: -50px; /* Se superpone hacia arriba en móviles */
+        width: 90%;
+        margin-right: auto;
+        margin-left: auto;
+    }
+}

@@ -1,0 +1,84 @@
+/* ==========================================================================
+   ESTILOS EXCLUSIVOS: FORMULARIO DE OFERTA LABORAL (SIN JAVASCRIPT)
+   ========================================================================== */
+
+/* Fondo degradado azul corporativo para todo el cuerpo */
+.bg-blue-gradient {
+    background: radial-gradient(circle at center, #7caad6 0%, #4a84be 60%, #2b5d91 100%) !important;
+    min-height: 100vh;
+    color: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Alerta visual en rojo para advertencias de campos obligatorios */
+.text-accent {
+    color: #ff6b6b !important;
+}
+
+/* Tarjeta contenedora translúcida blanca para el cuerpo del formulario */
+.card-formulario {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    color: #333333;
+}
+
+/* Tipografía y color para los títulos de cada campo */
+.form-label {
+    font-weight: 600;
+    color: #1E3A8A;
+}
+
+/* Personalización de los campos de entrada y selectores */
+.card-formulario .form-control,
+.card-formulario .form-select {
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    padding: 0.375rem 0.75rem;
+}
+
+/* Enfoque visual azul en los inputs al hacer clic */
+.card-formulario .form-control:focus,
+.card-formulario .form-select:focus {
+    border-color: #1E3A8A;
+    box-shadow: 0 0 0 0.25rem rgba(30, 58, 138, 0.25);
+}
+
+/* Botón personalizado para publicar la oferta */
+.btn-publicar {
+    background-color: #1E3A8A;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 10px 30px;
+    border: 1px solid #000000;
+    transition: all 0.3s ease;
+}
+
+.btn-publicar:hover {
+    background-color: #0c1b40;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Ajuste de tamaño para las imágenes del header corporativo */
+.tam-img {
+    width: 90px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.tam-img2 {
+    width: 100px;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* Texto decorativo del branding inferior */
+.footer-brand-text {
+    letter-spacing: 0.5px;
+}
+
+/* Fondo oscuro neutral para el footer de la página */
+.footer-neutral-dark {
+    background-color: #1A1A1A;
+}

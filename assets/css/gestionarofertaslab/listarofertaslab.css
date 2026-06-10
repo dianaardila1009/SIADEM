@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Estilos Corporativos SIADEM - Listado de Ofertas
+   ========================================================================== */
+
+/* Fondo Degradado Base */
+body.bg-blue-gradient {
+    background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+    font-family: 'Open Sans', sans-serif;
+    min-height: 100vh;
+}
+
+/* Tipografías de Encabezados */
+.panel-title, 
+.table-custom thead th, 
+.fw-bold {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Manejo y ajuste de Logos del Header */
+.header-logo-fit {
+    max-height: 65px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Suavizado visual de la Tarjeta */
+.content-card {
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0.98);
+}
+
+.sub-text {
+    font-size: 0.95rem;
+}
+
+/* Personalización sutil para los botones de las celdas */
+.action-btn {
+    padding: 0.4rem 0.8rem;
+    font-weight: 600;
+    font-size: 0.82rem;
+}
+
+/* Estilización del Footer interno de la tarjeta */
+.bg-white-custom {
+    background-color: #ffffff;
+}
+
+.footer-text {
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}

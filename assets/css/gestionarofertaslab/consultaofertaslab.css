@@ -1,0 +1,24 @@
+/* Estilos específicos para la interfaz de búsqueda avanzada de SIADEM */
+.content-card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table-custom th {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.action-btn {
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.action-btn:hover {
+    transform: scale(1.03);
+}
+
+.form-label {
+    font-size: 0.8rem;
+    margin-bottom: 0.4rem;
+}

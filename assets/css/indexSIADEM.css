@@ -1,0 +1,78 @@
+/* Nuevo Gradiente de Azules Vibrante pero Sofisticado */
+body, .bg-blue-gradient {
+    background: linear-gradient(135deg, #021b3a 0%, #073b75 50%, #011126 100%) !important;
+    min-height: 100vh;
+    color: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+/* Logos del Header */
+.tam-img { width: 90px; height: 65px; }
+.tam-img2 { width: 100px; height: 65px; }
+.tam-img3 { width: 105px; height: px; }   
+
+/* Iconos de Navegación */
+.nav-icons img {
+    width: 40px;
+    transition: transform 0.3s ease;
+}
+.nav-icons div:hover img {
+    transform: scale(1.1);
+}
+
+/* BOTÓN ORIGINAL EXACTO */
+.masinfo {
+    height: 50px;
+    width: 250px;
+    background-color: rgb(0, 89, 255);
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+.masinfo h5 {
+    color: white;
+    margin: 0;
+}
+.masinfo:hover {
+    background-color: #0042c2;
+    transform: translateY(-2px);
+}
+
+/* NUEVO: Footer Azul Neutro, Oscuro y Mate (Diferente al fondo) */
+.footer-neutral-dark {
+    background-color: #0e1e33 !important; 
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Componente Lottie */
+dotlottie-wc {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Tarjeta de Objetivos */
+.card-objetivos {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    height: 380px;
+}
+
+/* Redes Sociales */
+.redsocial {
+    width: 35px;
+    transition: 0.3s;
+}
+.redsocial:hover {
+    transform: translateY(-3px);
+}

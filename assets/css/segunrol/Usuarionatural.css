@@ -1,0 +1,132 @@
+/* ==========================================================================
+   Estilos de Inicio para Usuario Natural - SIADEM
+   ========================================================================== */
+
+/* Fondo abstracto con ondas o degradados azules según boceto */
+body.bg-blue-abstract {
+    background-color: #d2e4f9;
+    background-image: radial-gradient(at 20% 20%, #4e91dd 0px, transparent 50%),
+                      radial-gradient(at 80% 40%, #6aadff 0px, transparent 50%),
+                      radial-gradient(at 40% 80%, #0961cc 0px, transparent 50%);
+    font-family: 'Open Sans', sans-serif;
+    min-height: 100vh;
+}
+
+/* Tipografías Corporativas */
+.welcome-title,
+.brand-welcome-title,
+.section-offers-title,
+.card-selection-title {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Ajustes de la barra de navegación */
+.custom-nav {
+    border-bottom: 3px solid #1E3A8A;
+    box-shadow: #0f172a;
+}
+
+.nav-icon-link {
+    display: block;
+    line-height: 1.2;
+}
+
+.small-text {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #4b5563;
+}
+
+.extra-small-text {
+    font-size: 0.65rem;
+}
+
+.nav-logo-siadem {
+    max-height: 70px;
+    width: 100px;
+}
+
+.nav-logo-edu {
+    max-height: 45px;
+    width: auto;
+}
+
+/* Estilo del Saludo */
+.welcome-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.brand-welcome-title {
+    font-size: 1.8rem;
+    line-height: 1.2;
+    color: #1e293b;
+}
+
+/* Buscador Redondeado */
+.custom-search {
+    max-width: 280px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.custom-search .form-control:focus {
+    box-shadow: none;
+    border-color: #dee2e6;
+}
+
+/* Tarjeta del Videotutorial */
+.card-tutorial {
+    max-width: 380px;
+    border-radius: 12px;
+    background: #ffffff;
+}
+.video-placeholder {
+    background-color: #1e293b !important;
+    position: relative;
+}
+
+/* Animación de la flecha hacia abajo */
+.bounce-animation {
+    animation: bounce 2s infinite;
+}
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-8px); }
+    60% { transform: translateY(-4px); }
+}
+
+/* Título de Ofertas */
+.section-offers-title {
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: #1e3a8a;
+    letter-spacing: 1px;
+}
+
+/* Tarjetas de Selección de Ofertas (Laborales / Educativas) */
+.card-selection {
+    border-radius: 16px;
+    background-color: #ffffff;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+}
+
+.card-selection:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(30, 58, 138, 0.15) !important;
+    background-color: #f8fafc;
+}
+
+.card-selection-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #1e3a8a;
+}
+
+/* Widget de mini-calendario del wireframe */
+.calendar-widget {
+    max-width: 140px;
+    display: inline-block;
+    font-size: 0.8rem;
+}

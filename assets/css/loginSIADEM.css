@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Fjalla+One&family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap');
+
+/* Fondo radial basado en la imagen */
+body, .bg-siadem-gradient {
+    background: radial-gradient(circle at center, #3482cc 0%, #1e4d80 50%, #0d2a4a 100%) !important;
+    min-height: 100vh;
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.logosiadem {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  background-color: #ffffff79;
+}
+
+/* Botón Volver a la Página Principal (Estilo píldora superior izquierda) */
+.btn-volver-app {
+    background-color: rgba(255, 255, 255, 0.95);
+    color: #1e4d80;
+    padding: 8px 16px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+.btn-volver-app i {
+    font-size: 1.1rem;
+    margin-right: 4px;
+}
+
+.btn-volver-app:hover {
+    background-color: #ffffff;
+    color: #0d2a4a;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Título con la fuente Fjalla One */
+.title-fjalla {
+    font-family: 'Fjalla One', sans-serif !important;
+    color: #1e4d80;
+    text-transform: uppercase;
+    font-size: 1.35rem;
+    letter-spacing: 0.3px;
+}
+
+/* Tarjeta: Un poco más alta (ajuste leve de paddings) y adaptada en ancho */
+.modern-login-card {
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35) !important;
+    border: none;
+}
+
+/* Inputs y Selects (Un toque extra de altura con padding 8px) */
+.input-modern {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    padding: 8px 12px;
+    font-size: 0.88rem;
+    background-color: #fafafa;
+}
+
+.input-modern:focus {
+    border-color: #3482cc;
+    box-shadow: 0 0 0 0.2rem rgba(52, 130, 204, 0.1);
+    background-color: #fff;
+}
+
+.label-modern {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #6c757d;
+    margin-bottom: 4px;
+}
+
+/* Ajuste de color para las opciones del Rol */
+.option-blue {
+    color: #001d3b !important;
+    background-color: #6d6aff;
+}
+
+.option-yellow {
+    color: #6b5600 !important; /* Un amarillo oscuro/dorado para que sea legible sobre fondo blanco */
+    background-color: #ffd900;
+}
+
+/* Ajuste de logos internos */
+.logo-mini {
+    max-height: 35px;
+    width: auto;
+}
+
+/* Enlace de registro */
+.text-register-box {
+    font-size: 0.85rem;
+}
+
+.link-siadem {
+    color: #1e4d80;
+    text-decoration: none;
+}
+
+.link-siadem:hover {
+    color: #3482cc;
+    text-decoration: underline;
+}
+
+/* Botón de Ingreso con Gradiente Horizontal y relleno py-2.2 */
+.btn-siadem-gradient {
+    background: linear-gradient(135deg, #1E3A8A 0%, #3482cc 100%);
+    border: none;
+    color: #FFFFFF;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    padding: 10px;
+    transition: all 0.2s ease;
+}
+
+.btn-siadem-gradient:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 4px 10px rgba(52, 130, 204, 0.25);
+}
+
+/* Símbolo del Proyecto debajo del cuadro */
+.project-symbol {
+    max-height: 75px;
+    width: auto;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2)) brightness(1.1);
+    opacity: 0.85;
+}
