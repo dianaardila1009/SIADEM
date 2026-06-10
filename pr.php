@@ -26,7 +26,7 @@
                     <div class="card-body">
                         <h3 class="fw-bold" style="color: #004a43;">Investigar</h3>
                         <p class="text-muted small">
-                            Identificar necesidades y vacíos de información para propiciar estudios e investigaciones que permitan avanzar en la toma de decisiones.
+                            hello world
                         </p>
                         <div class="d-flex justify-content-end mt-3">
                             <span class="text-primary me-3 fs-3" style="cursor:pointer;">&larr;</span>
